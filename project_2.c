@@ -2,7 +2,7 @@
 int main(){
     srand(time(0));
     int player,computer = rand() % 3;
-    printf("Choose 0 for rock, 1 for paper, 2 for scissor!\n");
+    printf("Choose 0 for Rock, 1 for Paper, 2 for Scissor!\n");
     scanf("%d",&player);
     printf("Computer Chose %d\n",computer);
 
